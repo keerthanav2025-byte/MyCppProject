@@ -99,22 +99,27 @@ Expected last line: `... checks passed, 0 failed`.
 
 ### Student Portal
 
-![Student Portal 1](screenshots/Screenshot%202026-10-25%20205923.png)
+![Student Portal 1](student1.png)
 
-![Student Portal 2](screenshots/Screenshot%202026-10-25%20204253.png)
+![Student Portal 2](student2.png)
 
-![Student Portal 3](screenshots/Screenshot%202026-10-25%20204310.png)
+![Student Portal 3](student3.png)
 
-![Student Portal 4](screenshots/Screenshot%202026-10-25%20204328.png)
+![Student Portal 4](student4.png)
 
-![Student Portal 5](screenshots/Screenshot%202026-10-25%20204153.png)
+![Student Portal 5](student5.png)
+
+![Student Portal 5](student6.png)
 
 ### Admin Portal
 
-![Admin Portal 1](screenshots/Screenshot%202026-10-24%20233508.png)
+![Admin Portal 1](admin1.png)
 
-![Admin Portal 2](screenshots/Screenshot%202026-10-25%20203634.png)
+![Admin Portal 2](admin2.png)
 
-![Admin Portal 3](screenshots/Screenshot%202026-10-25%20203623.png)
+![Admin Portal 3](admin3.png)
 
-![Admin Portal 4](screenshots/Screenshot%202026-10-24%20233520.png)
+![Admin Portal 4](admin4.png)
+
+![Admin Portal 4](admin5.png)
+

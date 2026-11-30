@@ -1,0 +1,3 @@
+D:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\EVARA.dir/objects.a
+D:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\EVARA.dir/objects.a @CMakeFiles\EVARA.dir\objects1.rsp
+D:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\EVARA.dir/objects.a -Wl,--no-whole-archive -o EVARA.exe -Wl,--out-implib,libEVARA.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\EVARA.dir\linkLibs.rsp

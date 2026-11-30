@@ -1,0 +1,3 @@
+D:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\EVARA_AdminSetup.dir/objects.a
+D:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\EVARA_AdminSetup.dir/objects.a @CMakeFiles\EVARA_AdminSetup.dir\objects1.rsp
+D:\Qt\Tools\mingw1310_64\bin\g++.exe -g -static -Wl,--whole-archive CMakeFiles\EVARA_AdminSetup.dir/objects.a -Wl,--no-whole-archive -o EVARA_AdminSetup.exe -Wl,--out-implib,libEVARA_AdminSetup.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\EVARA_AdminSetup.dir\linkLibs.rsp

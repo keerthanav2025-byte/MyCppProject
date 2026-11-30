@@ -1,0 +1,42 @@
+2026-10-23 17:01:33  Application started
+2026-10-23 17:01:38  Sample data generated: 8 events, 40 participants, 120 registrations
+2026-10-23 17:02:00  Event added: #9 Hackathon 2026
+2026-10-23 17:02:38  Sample data generated: 8 events, 40 participants, 120 registrations
+2026-10-23 17:04:02  Application started
+2026-10-23 17:06:08  Buffered (size 65): 240 records, 4 read requests, 1.64 ms
+2026-10-23 17:06:13  Generated 5000 test registrations
+2026-10-23 17:06:30  File matching run: 5240 matched pairs
+2026-10-23 17:06:36  4-way merge: 5240 records in 4 runs, 20173 merge comparisons, output sorted: yes
+2026-10-23 17:06:49  Primary index search for 89: not found, 4 comparisons
+2026-10-23 17:07:12  Index verification of events.dat: consistent
+2026-10-23 17:07:13  Index files of events.dat rebuilt from the data file
+2026-10-24 18:01:02  Student registration #5241 created (Pending) for event #1
+2026-10-24 18:01:15  Simulated payment SIM-00000001 succeeded: ticket TKT-0001-005241 issued
+2026-10-25 00:07:08  Administrator logged in
+2026-10-25 00:07:49  Unbuffered (size 1): 5241 records, 5241 read requests, 259.60 ms
+2026-10-25 00:08:12  Linear search for 'Suraj' in participants.dat: found, 81 comparisons
+2026-10-25 20:36:15  Student registration #5242 created (Pending) for event #1
+2026-10-25 20:36:30  Simulated payment SIM-00000002 succeeded: ticket TKT-0001-005242 issued
+2026-10-25 20:39:52  Administrator logged in
+2026-10-25 20:42:32  File matching run: 5242 matched pairs
+2026-10-25 20:49:26  Administrator logged in
+2026-10-25 20:51:48  Event added: #18 Dance
+2026-10-25 20:55:31  Event added: #19 Dance
+2026-10-25 20:56:08  Registration TKT-0018-005243 (Confirmed): Sneha Bhat -> Dance (Student)
+2026-10-25 20:57:32  Participant added: #83 Kyra
+2026-10-28 11:08:14  Administrator logged in
+2026-10-28 11:10:24  Student registration #5244 created (Pending) for event #8
+2026-10-28 11:10:34  Simulated payment SIM-00000004 succeeded: ticket TKT-0008-005244 issued
+2026-10-28 11:20:29  Student registration #5245 created (Pending) for event #9
+2026-10-28 11:20:31  Simulated payment SIM-00000005 succeeded: ticket TKT-0009-005245 issued
+2026-10-28 11:20:53  Administrator logged in
+2026-10-30 10:09:21  Administrator logged in
+2026-11-26 12:13:36  Administrator logged in
+2026-11-26 12:18:07  File matching run: 5245 matched pairs
+2026-11-26 12:20:13  Student registration #5246 created (Pending) for event #11
+2026-11-26 12:20:17  Simulated payment SIM-00000006 succeeded: ticket TKT-0011-005246 issued
+2026-11-26 12:23:22  Student registration #5247 created (Pending) for event #11
+2026-11-26 12:23:24  Simulated payment SIM-00000007 succeeded: ticket TKT-0011-005247 issued
+2026-11-26 12:33:43  Registration #5248 (Pending): Sneha Bhat -> Dance (Student)
+2026-11-26 12:36:59  Event added: #20 poster preparations
+2026-11-26 12:38:36  Registration TKT-0020-005249 (Confirmed): Suraj -> poster preparations (Student)

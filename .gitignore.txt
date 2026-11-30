@@ -1,0 +1,28 @@
+# Build directories
+build/
+cmake-build-*/
+debug/
+release/
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+
+# Qt generated files
+*.moc
+moc_*
+ui_*
+
+# IDE files
+.idea/
+.vscode/
+*.user
+*.user.*
+
+# OS files
+Thumbs.db
+.DS_Store

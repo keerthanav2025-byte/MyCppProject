@@ -1,0 +1,159 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "EVARA",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "EVARA::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EVARA-Debug-f69a5e4d0e0853ce1e38.json",
+					"name" : "EVARA",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "EVARA_Admin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EVARA_Admin-Debug-621452966e9c855d55ab.json",
+					"name" : "EVARA_Admin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "EVARA_AdminSetup::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EVARA_AdminSetup-Debug-10d10d95ce4fccbbdb15.json",
+					"name" : "EVARA_AdminSetup",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "EVARA_AdminSetup_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EVARA_AdminSetup_autogen-Debug-a9a26a1a35b2f5feb828.json",
+					"name" : "EVARA_AdminSetup_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "EVARA_AdminSetup_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EVARA_AdminSetup_autogen_timestamp_deps-Debug-27189efa9b5bd3a68cd6.json",
+					"name" : "EVARA_AdminSetup_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "EVARA_Admin_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EVARA_Admin_autogen-Debug-bfb8300ad8275cc6828d.json",
+					"name" : "EVARA_Admin_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "EVARA_Admin_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EVARA_Admin_autogen_timestamp_deps-Debug-cde3c279d0aa7be2c58a.json",
+					"name" : "EVARA_Admin_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "EVARA_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EVARA_autogen-Debug-cb44bd0672109910f213.json",
+					"name" : "EVARA_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "EVARA_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EVARA_autogen_timestamp_deps-Debug-0a743382262afa5b23ee.json",
+					"name" : "EVARA_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "evara_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-evara_core-Debug-059bb7850a461c57576d.json",
+					"name" : "evara_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "evara_core_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-evara_core_autogen-Debug-4fd44d39a1f25f7f18fe.json",
+					"name" : "evara_core_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "evara_core_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-evara_core_autogen_timestamp_deps-Debug-c50a59178b7821446371.json",
+					"name" : "evara_core_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/EVARA/EVARA/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug",
+		"source" : "D:/EVARA/EVARA"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

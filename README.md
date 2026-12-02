@@ -94,32 +94,23 @@ Expected last line: `... checks passed, 0 failed`.
   The administrator can cancel stale Pending registrations.
 * If a program crashes between two writes of one operation, the Admin "Check consistency" page reports the difference.
 * Single computer only. The cross-program lock is a folder `data/.lock`; a lock older than 30 seconds is treated as stale.
-* ## Application Screenshots
-* ## Application Screenshots
+
+## Application Screenshots
 
 ### Student Portal
 
-![Student Portal 1](student1.png)
-
-![Student Portal 2](student2.png)
-
-![Student Portal 3](student3.png)
-
-![Student Portal 4](student4.png)
-
-![Student Portal 5](student5.png)
-
-![Student Portal 5](student6.png)
+![Student Portal 1](screenshots/student1.png)
+![Student Portal 2](screenshots/student2.png)
+![Student Portal 3](screenshots/student3.png)
+![Student Portal 4](screenshots/student4.png)
+![Student Portal 5](screenshots/student5.png)
+![Student Portal 6](screenshots/student6.png)
 
 ### Admin Portal
 
-![Admin Portal 1](admin1.png)
-
-![Admin Portal 2](admin2.png)
-
-![Admin Portal 3](admin3.png)
-
-![Admin Portal 4](admin4.png)
-
-![Admin Portal 4](admin5.png)
+![Admin Portal 1](screenshots/admin1.png)
+![Admin Portal 2](screenshots/admin2.png)
+![Admin Portal 3](screenshots/admin3.png)
+![Admin Portal 4](screenshots/admin4.png)
+![Admin Portal 5](screenshots/admin5.png)
 
